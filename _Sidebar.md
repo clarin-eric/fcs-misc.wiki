@@ -1,4 +1,5 @@
 ## [Extension Proposals](Extensions-to-FCS-specification)
+* ⚙️ [AAI](Extension%3A AAI)
 * ⚙️ [LexFCS - FCS for Lexical Resources](Extension%3A-LexFCS)
 * 🧪 [EntityFCS - Search with entity IDs](Extension%3A-EntityFCS)
 * 💭 [Metadata for Result](Extension%3A-Metadata-for-Result)

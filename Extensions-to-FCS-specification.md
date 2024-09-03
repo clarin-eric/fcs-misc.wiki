@@ -5,7 +5,7 @@ List of suggested or current work-in-progress FCS specification extension propos
 * [Extension: EntityFCS - Search for entity annotations](Extension%3A-EntityFCS) 🔍📃🧩
 * [Extension: Syntactic Search](Extension%3A-Syntactic-Search) 🔍📃
 * [Extension: Metadata for Result](Extension%3A-Metadata-for-Result) 📃
-* [Extension: Custom Fonts for Results](Extension%3A-Custom-Fonts) 📃
+* [Extension: Custom Fonts for Results](Extension%3A-Custom-Fonts) 📃🧩
 
 Icon Legend:
 * 🧩: extends infrastructure

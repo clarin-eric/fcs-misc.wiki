@@ -5,3 +5,7 @@
 * 💭 [Syntactic Search](Extension%3A-Syntactic-Search)
 * 💭 [Metadata for Result](Extension%3A-Metadata-for-Result)
 * 💭 [Custom Fonts for Results](Extension%3A-Custom-Fonts)
+
+⚙️ wip, testing
+🧪 experimental
+💭 ideation

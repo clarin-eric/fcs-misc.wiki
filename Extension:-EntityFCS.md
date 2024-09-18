@@ -27,6 +27,10 @@ Searching using an entity ID
 
 ## Implementation and Extension of FCS
 
-* _Advanced Search_ with new _Layer Type Identifier_ of `entity` that should annotate tokens/spans using entity IDs (prefixed or full URIs)
+* _Advanced Search_ with new _Layer Type Identifier_ of `entity` that can be used to annotate tokens/spans with entity IDs (prefixed or full URIs)
+  * _FCS-QL_ can then search with the `entity` field type, custom identifier may be used to distinguish between different entity layers
+  * Q: Should entity IDs be fully resolved URIs or can then be short identifiers?  
+    Q: If short identifiers (e.g., a number or string) should they be prefixed with the knowledge base identifier (e.g., `wikidata:`, `gnd:`, `geonames:`) or are they distinguishable using the layer with its ID? Searching in the generic `entity` layer would make using prefixed entity IDs better for disambiguation.
+    Q: Are prefixed variants easier for users for searching? (also for input support?)
 * in [Vuetify FCS Frontend (demo)](https://tppssi-demo.saw-leipzig.de/) with custom search input support (ID suggestions) and visualization (see [section _Resource and Materials_](#resource-and-materials))
 * Entity search "mode" in [FCS Aggregator](https://github.com/clarin-eric/fcs-sru-aggregator) to generate search queries (using IDs) for both _Advanced Search_ and _Lexical Search_ (see [LexFCS - FCS for Lexical Resources](Extension%3A-LexFCS)) for aggregated results over multiple search query types

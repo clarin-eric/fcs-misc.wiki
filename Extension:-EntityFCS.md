@@ -24,3 +24,9 @@ Searching using an entity ID
 * Entity ID resolution (due to different vocabularies)
   * on endpoint or client (FCS Aggregator, search support) side
 * Idea: FCS client (FCS Aggregator) with keyword expansion using entity ID to generate list of word forms for native search
+
+## Implementation and Extension of FCS
+
+* _Advanced Search_ with new _Layer Type Identifier_ of `entity` that should annotate tokens/spans using entity IDs (prefixed or full URIs)
+* in [Vuetify FCS Frontend (demo)](https://tppssi-demo.saw-leipzig.de/) with custom search input support (ID suggestions) and visualization (see [section _Resource and Materials_](#resource-and-materials))
+* Entity search "mode" in [FCS Aggregator](https://github.com/clarin-eric/fcs-sru-aggregator) to generate search queries (using IDs) for both _Advanced Search_ and _Lexical Search_ (see [LexFCS - FCS for Lexical Resources](Extension%3A-LexFCS)) for aggregated results over multiple search query types

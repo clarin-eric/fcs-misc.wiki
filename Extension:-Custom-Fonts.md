@@ -24,4 +24,8 @@ Custom fonts should also use some open/free license.
 
 ## Examples
 
+* KompLett: https://tcdh.uni-trier.de/en/projekt/komplett
+* _Thesaurus Linguae Aegyptiae_ (Egyptian hieroglyphs): https://text-plus.org/themen-dokumentation/user-storys-2020/user-story-313/
+* Fonts and support for sign language and spoken language?
+
 ## Questions
